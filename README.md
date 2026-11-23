@@ -29,12 +29,12 @@ Away from the keyboard: basketball, anime, and helping junior developers get uns
 
 ## Start Here
 
+- 📡 **[FieldSync](https://github.com/chrismoussounda/fieldsync)** - field work orders that keep working offline, on a hand-built sync engine ([live demo](https://fieldsync-iota.vercel.app), no account needed)
 - 📈 **[StatusPulse](https://github.com/chrismoussounda/status-pulse)** - uptime monitoring with public status pages, on free-tier infrastructure ([live demo](https://status-pulse-eta.vercel.app/en/status/demo))
 
 ## Current Projects
 
 - 🏠 **Luka Yango** - property rental marketplace for Congo-Brazzaville, with AI-assisted semantic search (launching soon)
-- 📡 **FieldSync** - offline-first field-data app with a hand-built sync engine (in progress)
 - 🎙️ **TalentFlow** - recruitment platform with AI-led voice interviews
 - 🏛️ **Government & fintech platforms** - health insurance, justice, payments and insurance systems in production
 
