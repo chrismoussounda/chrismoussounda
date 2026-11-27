@@ -1,8 +1,8 @@
 # Hi, I'm Christoffert 👋
 
-📍 **Brazzaville ↔ Pointe-Noire, Congo** | 🛠️ **Full-Stack & AI Engineer** | 🧭 **Ex-Technical Lead at Ginov**
+📍 **Brazzaville, Congo** | 🛠️ **Full-Stack Developer · Web, mobile & AI** | 🌐 **[chrismoussounda.vercel.app](https://chrismoussounda.vercel.app)**
 
-Building web, mobile and AI-powered products for places where the network drops, payments run on mobile money, and users switch between French and English.
+Building web, mobile and AI-powered products for places where the network drops and payments run on mobile money.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -19,11 +19,11 @@ Building web, mobile and AI-powered products for places where the network drops,
 
 ## About Me
 
-I learned to build software in a place where the connection drops mid-request, most people pay with mobile money, and one screen has to work in French and in English. That shaped how I work: I assume the network will fail, I keep things light, and I test on the phone people actually own.
+I learned to build software in a place where the connection drops mid-request and most people pay with mobile money. That shaped how I work: I assume the network will fail, I keep things light, and I test on the phone people actually own.
 
-I started as an intern and ended up leading the team. Along the way I've built testing tools, a fintech back office, and platforms that government services run on every day. I like owning a feature from the database to the last pixel, and when something has to ship, I see it through to the end. I don't call it done until it actually works for the people using it.
+I joined Ginov as a full-stack developer and went on to lead the team. Along the way I've built testing tools, a fintech back office, and platforms that government services run on every day. I like owning a feature from the database to the last pixel, and when something has to ship, I see it through to the end. I don't call it done until it actually works for the people using it.
 
-Lately I've been putting AI to work inside real products, such as search that understands what people mean and voice interviews that run by themselves, while building my own marketplace for renting homes in Congo.
+Lately I've been putting AI to work inside real products, such as search that understands what people mean, while building my own marketplace for renting homes in Congo.
 
 Away from the keyboard: basketball, anime, and helping junior developers get unstuck.
 
@@ -35,18 +35,18 @@ Away from the keyboard: basketball, anime, and helping junior developers get uns
 ## Current Projects
 
 - 🏠 **Luka Yango** - property rental marketplace for Congo-Brazzaville, with AI-assisted semantic search (launching soon)
-- 🎙️ **TalentFlow** - recruitment platform with AI-led voice interviews
-- 🏛️ **Government & fintech platforms** - health insurance, justice, payments and insurance systems in production
+- 🏛️ **Government & business platforms** - justice, health insurance and insurance ([see the portfolio](https://chrismoussounda.vercel.app))
 
 ## Past Work
 
-- 💳 **Maouene Pay** - fintech: backend API, back office, website and mobile app
+- 💳 **Maouene Pay** - fintech: backend API, back office and website
 - 🧪 **Qwisti** - application-testing tool, full-stack lead
 - 📋 **Copileo** - project management for steering committees, backend lead
 - 🔌 **Daxium Connect** - connectors for Daxium Air forms
 
 ## Get in Touch
 
+- 🌐 [Portfolio](https://chrismoussounda.vercel.app)
 - 💼 [LinkedIn](https://www.linkedin.com/in/chrismoussounda/)
 - ✉️ christmoussounda@gmail.com
 
