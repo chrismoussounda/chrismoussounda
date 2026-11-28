@@ -31,6 +31,8 @@ Away from the keyboard: basketball, anime, and helping junior developers get uns
 
 - 📡 **[FieldSync](https://github.com/chrismoussounda/fieldsync)** - field work orders that keep working offline, on a hand-built sync engine ([live demo](https://fieldsync.chrismoussounda.com), no account needed)
 - 📈 **[StatusPulse](https://github.com/chrismoussounda/status-pulse)** - uptime monitoring with public status pages, on free-tier infrastructure ([live demo](https://status.chrismoussounda.com/en/status/demo))
+- 💳 **[TallyPay](https://github.com/chrismoussounda/tallypay)** - double-entry payment ledger and signed-webhook gateway ([live demo](https://tallypay.chrismoussounda.com), no account needed)
+- 📲 **[Mbongo](https://github.com/chrismoussounda/mbongo)** - a fake MTN MoMo and Airtel Money operator for Congo that fails on purpose, to test payment integrations ([live demo](https://mbongo.chrismoussounda.com))
 
 ## Current Projects
 
