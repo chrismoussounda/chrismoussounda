@@ -1,6 +1,6 @@
 # Hi, I'm Christoffert 👋
 
-📍 **Brazzaville, Congo** | 🛠️ **Full-Stack Developer · Web, mobile & AI** | 🌐 **[chrismoussounda.vercel.app](https://chrismoussounda.vercel.app)**
+📍 **Brazzaville, Congo** | 🛠️ **Full-Stack Developer · Web, mobile & AI** | 🌐 **[chrismoussounda.com](https://chrismoussounda.com)**
 
 Building web, mobile and AI-powered products for places where the network drops and payments run on mobile money.
 
@@ -35,7 +35,7 @@ Away from the keyboard: basketball, anime, and helping junior developers get uns
 ## Current Projects
 
 - 🏠 **Luka Yango** - property rental marketplace for Congo-Brazzaville, with AI-assisted semantic search (launching soon)
-- 🏛️ **Government & business platforms** - justice, health insurance and insurance ([see the portfolio](https://chrismoussounda.vercel.app))
+- 🏛️ **Government & business platforms** - justice, health insurance and insurance ([see the portfolio](https://chrismoussounda.com))
 
 ## Past Work
 
@@ -46,7 +46,7 @@ Away from the keyboard: basketball, anime, and helping junior developers get uns
 
 ## Get in Touch
 
-- 🌐 [Portfolio](https://chrismoussounda.vercel.app)
+- 🌐 [Portfolio](https://chrismoussounda.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/chrismoussounda/)
 - ✉️ christmoussounda@gmail.com
 
